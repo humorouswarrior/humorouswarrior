@@ -1,18 +1,16 @@
 <h1 align="center">Hi 👋, I'm Vaibhav Khandelwal :)</h1>
-<h3 align="center">A passionate Computer Science Engineer from India</h3>
+<h3 align="center">A passionate Computer Science Engineer from New Delhi, India</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=humorouswarrior&label=Profile%20views&color=0e75b6&style=flat" alt="humorouswarrior" /> </p>
 
 
-- 🔭 I’m currently exploring opportunities in ** Web development, Python programming and Data Science.**
+- 🔭 I’m currently exploring opportunities in ** Python programming, Agentic AI and devops related roles**
 
-- 🌱 I’m currently learning **Backend Development, Python and data science, Databases, Basics of networking, Android OS development and Web Development**
+- 🌱 I’m currently working as SWE-1 at **Ciena India**. I have worked with the latest and greatest network tech, along with platform development, Docker containers, Jenkins, and more!
 
-- 👯 I’m looking to collaborate for **Web development projects, preferably based on react.js and node.js**
+- 👨‍💻 All of my projects are available at [github.com/humorouswarrior?tab=repositories](github.com/humorouswarrior?tab=repositories) (To be updated Soon!)
 
-- 👨‍💻 All of my projects are available at [github.com/humorouswarrior?tab=repositories](github.com/humorouswarrior?tab=repositories)
-
-- 💬 Ask me about **React.js, MongoDb, Express.js, Android devices in general, DSA in C++, JavaScript etc.**
+- 💬 Ask me about **Python programming, Agentic AI, Network protocols and traffic forwarding tech, Docker, Linux, DSA, MERN stack, REST/Fast APIs** 
 
 - 📫 How to reach me **khandelwalv971@gmail.com**
 
