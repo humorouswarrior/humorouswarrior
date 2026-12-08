@@ -3,9 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://humorouswarrior.github.io"><img src="https://img.shields.io/badge/Portfolio-humorouswarrior.github.io-e0a85a?style=for-the-badge&labelColor=121212" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/humorouswarrior/"><img src="https://img.shields.io/badge/LinkedIn-Connect-025579?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=121212" alt="LinkedIn"></a>
-  <a href="mailto:khandelwalv971@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-553528?style=for-the-badge&logo=gmail&logoColor=white&labelColor=121212" alt="Email"></a>
+  🌐 <a href="https://humorouswarrior.github.io"><b>humorouswarrior.github.io</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  💼 <a href="https://www.linkedin.com/in/humorouswarrior/"><b>linkedin.com/in/humorouswarrior</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  ✉️ <a href="mailto:khandelwalv971@gmail.com"><b>khandelwalv971@gmail.com</b></a>
 </p>
 
 🛰️ **By day:** Python & Go that configures and secures routers over **gNMI, gNSI and OpenConfig** at Ciena.<br>
