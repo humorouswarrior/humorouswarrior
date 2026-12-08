@@ -24,7 +24,7 @@
     </td>
     <td width="50%" valign="top">
       🤝 <b><a href="https://github.com/humorouswarrior/Cred-Support-Agent">Cred Support Agent</a></b><br>
-      Three CrewAI agents give cited answers, with PII masking, prompt-injection screening and an Autogen review team.
+      Three CrewAI agents give cited answers, with PII masking, prompt-injection screening and an Autogen review team. <a href="https://130-210-42-157.sslip.io/"><b>Try the live demo →</b></a>
     </td>
   </tr>
   <tr>
