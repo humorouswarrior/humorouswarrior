@@ -1,25 +1,46 @@
-### Hi, I'm Vaibhav 👋
+<p align="center">
+  <img src="assets/banner.svg" alt="Vaibhav Khandelwal: Routing/IP software engineer at Ciena. I automate routers, build AI that shows its sources and run LLMs on my own GPU." width="100%">
+</p>
 
-I'm a **Routing/IP software engineer at [Ciena](https://www.ciena.com)**, where I build model-driven management and security automation for routers in **Python and Go**, over **gNMI, gNOI, gNSI and OpenConfig**. Outside work I build **AI tools that check their answers against the source** before anyone sees them, running on my own GPU or on open models in the cloud.
+<p align="center">
+  <a href="https://humorouswarrior.github.io"><img src="https://img.shields.io/badge/Portfolio-humorouswarrior.github.io-e0a85a?style=for-the-badge&labelColor=121212" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/humorouswarrior/"><img src="https://img.shields.io/badge/LinkedIn-Connect-025579?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=121212" alt="LinkedIn"></a>
+  <a href="mailto:khandelwalv971@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-553528?style=for-the-badge&logo=gmail&logoColor=white&labelColor=121212" alt="Email"></a>
+</p>
 
-**Portfolio:** [humorouswarrior.github.io](https://humorouswarrior.github.io) · **LinkedIn:** [in/humorouswarrior](https://www.linkedin.com/in/humorouswarrior/) · **Email:** khandelwalv971@gmail.com
+🛰️ **By day:** Python & Go that configures and secures routers over **gNMI, gNSI and OpenConfig** at Ciena.<br>
+🧠 **By night:** AI tools that **check their answers against the source** before anyone sees them.<br>
+⚡ **Fun fact:** my desktop GPU runs a 35B-parameter model at ~50 tokens/s.
 
----
+### 🚀 Things I've built
 
-#### Featured projects
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🔌 <a href="https://github.com/humorouswarrior/llm-mcp">llm-mcp</a></h4>
+      16 AI tools behind one MCP server, with API keys, rate limits, TLS and audit logs. Code search: <b>19 ms → 1.4 ms</b>.
+    </td>
+    <td width="50%" valign="top">
+      <h4>🤝 <a href="https://github.com/humorouswarrior/Cred-Support-Agent">Cred Support Agent</a></h4>
+      Three CrewAI agents with cited answers, PII masking, prompt-injection screening and an Autogen review team.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📄 <a href="https://github.com/humorouswarrior/doc-chat">doc-chat</a></h4>
+      Ask your PDFs anything; every quote is verified on the real page. First answer: <b>44.6 s → 3.9 s</b>.
+    </td>
+    <td width="50%" valign="top">
+      <h4>🖥️ <a href="https://github.com/humorouswarrior/llamacpp-setup">llamacpp-setup</a></h4>
+      A 35B model on a 12 GB consumer GPU, serving coding assistants. Home of the tools above.
+    </td>
+  </tr>
+</table>
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**llm-mcp**](https://github.com/humorouswarrior/llm-mcp) | One Model Context Protocol server for 16 local AI tools (code Q&A, document Q&A, SQL and regex builders), with per-user API keys, rate limits, TLS and audit logs. Rebuilt its code search: 19 ms → 1.4 ms per query. | Python · MCP · SQLite · Docker |
-| [**Cred Support Agent**](https://github.com/humorouswarrior/Cred-Support-Agent) | Multi-agent loan-support assistant: CrewAI agents answer with citations from a ChromaDB knowledge base, guardrails mask PII and block prompt injection, and an Autogen team reviews every draft. | CrewAI · Autogen · ChromaDB · FastAPI |
-| [**doc-chat**](https://github.com/humorouswarrior/doc-chat) | Q&A over PDFs (scanned too), Word and HTML where every quoted citation is verified against the document. Prompt-cache read-ahead cut the first answer from 44.6 s to 3.9 s. | Python · llama.cpp · BM25 · OCR |
-| [**llamacpp-setup**](https://github.com/humorouswarrior/llamacpp-setup) | A 35B mixture-of-experts model on a 12 GB consumer GPU (Vulkan) at about 50 tokens/s, serving coding assistants and OpenAI-compatible apps; home of the tools above. | llama.cpp · Vulkan · Bash |
+### 🧰 Toolbox
 
-More in the same stack: [codebase-guide](https://github.com/humorouswarrior/codebase-guide) (explains any repository with checked file:line citations) · [query-builder](https://github.com/humorouswarrior/query-builder) (plain English to SQL or regex, each query run and cross-checked) · [commit-writer](https://github.com/humorouswarrior/commit-writer) (Conventional Commit messages from staged changes).
+<p>
+  <img src="https://skillicons.dev/icons?i=py,go,c,cpp,bash,docker,linux,fastapi,redis,postgres,mongodb,git,jenkins,azure,grafana,react,nextjs&perline=17" alt="Python, Go, C, C++, Bash, Docker, Linux, FastAPI, Redis, PostgreSQL, MongoDB, Git, Jenkins, Azure DevOps, Grafana, React, Next.js">
+</p>
 
-#### What I work with
-
-**Languages:** Python, Go, C/C++, SQL, JavaScript<br>
-**Networking:** gNMI, gNOI, gNSI, OpenConfig/YANG, TACACS+, Arista EOS, IP routing<br>
-**Backend and delivery:** FastAPI, Redis/RQ, Docker, Linux, Jenkins, Azure DevOps, Grafana<br>
-**AI:** LLM agents (CrewAI, Autogen), MCP, retrieval-augmented generation, llama.cpp
+**Networking:** gNMI · gNOI · gNSI · OpenConfig/YANG · TACACS+ · Arista EOS &nbsp;|&nbsp; **AI:** CrewAI · Autogen · MCP · RAG · llama.cpp

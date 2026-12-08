@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Vaibhav Khandelwal: I automate routers. I build AI that shows its sources. I run LLMs on my own GPU.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16120f"/>
+      <stop offset="1" stop-color="#0d141a"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" x2="1">
+      <stop offset="0" stop-color="#e0a85a"/>
+      <stop offset="1" stop-color="#5fb7dc"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" x2="1">
+      <stop offset="0" stop-color="#553528"/>
+      <stop offset="1" stop-color="#025579"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.15" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#553528" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#553528" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.9" cy="0.85" r="0.6">
+      <stop offset="0" stop-color="#025579" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#025579" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="1200" height="300" rx="24"/></clipPath>
+    <style>
+      .name { font: 700 64px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: .5px; }
+      .tag  { font: 600 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: 1.5px; fill: #f2f2f2; }
+      .line { font: 500 32px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: url(#brand); opacity: 0; }
+      .l1 { animation: show 9s infinite; }
+      .l2 { animation: show 9s infinite 3s; }
+      .l3 { animation: show 9s infinite 6s; }
+      @keyframes show {
+        0% { opacity: 0; transform: translateY(10px); }
+        5%, 28% { opacity: 1; transform: translateY(0); }
+        33%, 100% { opacity: 0; transform: translateY(-10px); }
+      }
+      .caret { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .pkt { animation: travel 3.2s linear infinite; }
+      .pkt2 { animation: travel 3.2s linear infinite 1.6s; }
+      @keyframes travel { from { offset-distance: 0%; } to { offset-distance: 100%; } }
+      .node { animation: pulse 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .n2 { animation-delay: .6s; } .n3 { animation-delay: 1.2s; } .n4 { animation-delay: 1.8s; } .n5 { animation-delay: 2.4s; }
+      @keyframes pulse { 0%, 100% { transform: scale(1); opacity: .9; } 50% { transform: scale(1.35); opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) {
+        .l1 { opacity: 1; animation: none; } .l2, .l3 { display: none; }
+        .pkt, .pkt2, .node, .caret { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#glowA)"/>
+    <rect width="1200" height="300" fill="url(#glowB)"/>
+
+    <!-- a small network on the right: routers (nodes) and packets moving along links -->
+    <g fill="none" stroke="url(#edge)" stroke-width="2.5" opacity=".9">
+      <path id="e1" d="M870 90 L990 60"/>
+      <path id="e2" d="M990 60 L1100 130"/>
+      <path id="e3" d="M870 90 L940 200"/>
+      <path id="e4" d="M940 200 L1100 130"/>
+      <path id="e5" d="M940 200 L1060 240"/>
+      <path id="e6" d="M990 60 L940 200"/>
+    </g>
+    <path id="route" d="M870 90 L990 60 L1100 130 L940 200 L1060 240" fill="none" stroke="none"/>
+    <circle r="5" fill="#e0a85a" class="pkt" style="offset-path: path('M870 90 L990 60 L1100 130 L940 200 L1060 240');"/>
+    <circle r="5" fill="#5fb7dc" class="pkt2" style="offset-path: path('M1060 240 L940 200 L870 90 L990 60 L1100 130');"/>
+    <g fill="#1b1b1b" stroke="#e0a85a" stroke-width="3">
+      <circle class="node" cx="870" cy="90" r="11"/>
+      <circle class="node n2" cx="990" cy="60" r="11" stroke="#5fb7dc"/>
+      <circle class="node n3" cx="1100" cy="130" r="11"/>
+      <circle class="node n4" cx="940" cy="200" r="11" stroke="#5fb7dc"/>
+      <circle class="node n5" cx="1060" cy="240" r="11"/>
+    </g>
+
+    <!-- text -->
+    <rect x="60" y="52" width="462" height="38" rx="19" fill="url(#edge)" stroke="#ffffff" stroke-opacity=".45"/>
+    <text x="80" y="78" class="tag">ROUTING/IP SOFTWARE ENGINEER · CIENA</text>
+    <text x="58" y="162" class="name" fill="url(#brand)">Vaibhav Khandelwal</text>
+    <text x="60" y="222" class="line l1">I automate routers.<tspan class="caret" fill="#e0a85a">▍</tspan></text>
+    <text x="60" y="222" class="line l2">I build AI that shows its sources.<tspan class="caret" fill="#e0a85a">▍</tspan></text>
+    <text x="60" y="222" class="line l3">I run LLMs on my own GPU.<tspan class="caret" fill="#e0a85a">▍</tspan></text>
+  </g>
+</svg>
