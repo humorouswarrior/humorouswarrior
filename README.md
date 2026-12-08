@@ -20,7 +20,7 @@
   <tr>
     <td width="50%" valign="top">
       🔌 <b><a href="https://github.com/humorouswarrior/llm-mcp">llm-mcp</a></b><br>
-      16 AI tools behind one MCP server, with API keys, rate limits, TLS and audit logs. Code search went from <b>19 ms to 1.4 ms</b>.
+      16 AI tools behind one MCP server, with mutual TLS, a deny-by-default access policy and a tamper-evident audit log.
     </td>
     <td width="50%" valign="top">
       🤝 <b><a href="https://github.com/humorouswarrior/Cred-Support-Agent">Cred Support Agent</a></b><br>
@@ -30,7 +30,7 @@
   <tr>
     <td width="50%" valign="top">
       📄 <b><a href="https://github.com/humorouswarrior/doc-chat">doc-chat</a></b><br>
-      Ask your PDFs anything, and every quote is verified on the real page. First answer went from <b>44.6 s to 3.9 s</b>.
+      Ask your PDFs anything, including scanned ones, and every quote is verified on the real page.
     </td>
     <td width="50%" valign="top">
       🖥️ <b><a href="https://github.com/humorouswarrior/llamacpp-setup">llamacpp-setup</a></b><br>
