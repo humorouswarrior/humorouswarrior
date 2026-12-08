@@ -20,7 +20,7 @@
   <tr>
     <td width="50%" valign="top">
       🔌 <b><a href="https://github.com/humorouswarrior/llm-mcp">llm-mcp</a></b><br>
-      16 AI tools behind one MCP server, with mutual TLS, a deny-by-default access policy and a tamper-evident audit log.
+      16 AI tools behind one MCP server, with mutual TLS, a deny-by-default access policy and a tamper-evident audit log. <a href="https://tools.130-210-42-157.sslip.io/"><b>Try the playground →</b></a>
     </td>
     <td width="50%" valign="top">
       🤝 <b><a href="https://github.com/humorouswarrior/Cred-Support-Agent">Cred Support Agent</a></b><br>
@@ -30,11 +30,11 @@
   <tr>
     <td width="50%" valign="top">
       📄 <b><a href="https://github.com/humorouswarrior/doc-chat">doc-chat</a></b><br>
-      Ask your PDFs anything, including scanned ones, and every quote is verified on the real page.
+      Ask your PDFs anything, including scanned ones, and every quote is verified on the real page. <a href="https://docchat.130-210-42-157.sslip.io/"><b>Try the live demo →</b></a>
     </td>
     <td width="50%" valign="top">
       🖥️ <b><a href="https://github.com/humorouswarrior/llamacpp-setup">llamacpp-setup</a></b><br>
-      A 35B model on a 12 GB consumer GPU, serving coding assistants. It's the home of the tools above.
+      A 35B model on a 12 GB consumer GPU, serving coding assistants. It's the home of the tools above, including <a href="https://github.com/humorouswarrior/codebase-guide">codebase-guide</a>. <a href="https://codeguide.130-210-42-157.sslip.io/"><b>Try codebase-guide →</b></a>
     </td>
   </tr>
 </table>
