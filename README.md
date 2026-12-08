@@ -1,23 +1,25 @@
-<h1 align="center">Hi 👋, I'm Vaibhav Khandelwal :)</h1>
-<h3 align="center">A passionate Computer Science Engineer from New Delhi, India</h3>
+### Hi, I'm Vaibhav 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=humorouswarrior&label=Profile%20views&color=0e75b6&style=flat" alt="humorouswarrior" /> </p>
+I'm a **Routing/IP software engineer at [Ciena](https://www.ciena.com)**, where I build model-driven management and security automation for routers in **Python and Go**, over **gNMI, gNOI, gNSI and OpenConfig**. Outside work I build **AI tools that check their answers against the source** before anyone sees them, running on my own GPU or on open models in the cloud.
 
+**Portfolio:** [humorouswarrior.github.io](https://humorouswarrior.github.io) · **LinkedIn:** [in/humorouswarrior](https://www.linkedin.com/in/humorouswarrior/) · **Email:** khandelwalv971@gmail.com
 
-- 🔭 I’m currently exploring opportunities in ** Python programming, Agentic AI and devops related roles**
+---
 
-- 🌱 I’m currently working as SWE-1 at **Ciena India**. I have worked with the latest and greatest network tech, along with platform development, Docker containers, Jenkins, Redis and more!
+#### Featured projects
 
-- 👨‍💻 All of my projects are available at [github.com/humorouswarrior?tab=repositories](github.com/humorouswarrior?tab=repositories) (To be updated Soon!)
+| Project | What it does | Stack |
+|---|---|---|
+| [**llm-mcp**](https://github.com/humorouswarrior/llm-mcp) | One Model Context Protocol server for 16 local AI tools (code Q&A, document Q&A, SQL and regex builders), with per-user API keys, rate limits, TLS and audit logs. Rebuilt its code search: 19 ms → 1.4 ms per query. | Python · MCP · SQLite · Docker |
+| [**Cred Support Agent**](https://github.com/humorouswarrior/Cred-Support-Agent) | Multi-agent loan-support assistant: CrewAI agents answer with citations from a ChromaDB knowledge base, guardrails mask PII and block prompt injection, and an Autogen team reviews every draft. | CrewAI · Autogen · ChromaDB · FastAPI |
+| [**doc-chat**](https://github.com/humorouswarrior/doc-chat) | Q&A over PDFs (scanned too), Word and HTML where every quoted citation is verified against the document. Prompt-cache read-ahead cut the first answer from 44.6 s to 3.9 s. | Python · llama.cpp · BM25 · OCR |
+| [**llamacpp-setup**](https://github.com/humorouswarrior/llamacpp-setup) | A 35B mixture-of-experts model on a 12 GB consumer GPU (Vulkan) at about 50 tokens/s, serving coding assistants and OpenAI-compatible apps; home of the tools above. | llama.cpp · Vulkan · Bash |
 
-- 💬 Ask me about **Python programming, Agentic AI, Network protocols and traffic forwarding tech, Docker, Linux, DSA, MERN stack, REST/Fast APIs, Redis** 
+More in the same stack: [codebase-guide](https://github.com/humorouswarrior/codebase-guide) (explains any repository with checked file:line citations) · [query-builder](https://github.com/humorouswarrior/query-builder) (plain English to SQL or regex, each query run and cross-checked) · [commit-writer](https://github.com/humorouswarrior/commit-writer) (Conventional Commit messages from staged changes).
 
-- 📫 Reach me @**khandelwalv971@gmail.com**
+#### What I work with
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/humorouswarrior/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/vaibhav-khandelwal-8a85551b8" height="30" width="40" /></a>
-<a href="https://www.facebook.com/vaibhav.khandelwal.9210" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/vaibhav.khandelwal.9210" height="30" width="40" /></a>
-<a href="https://www.instagram.com/vaibhav.khandelwal/?next=%2Fvaibhav.khandelwal%2F" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="vaibhav.khandelwal" height="30" width="40" /></a>
-<a href="https://discord.gg/Vaibhav#2971" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Vaibhav#2971" height="30" width="40" /></a>
-</p>
+**Languages:** Python, Go, C/C++, SQL, JavaScript<br>
+**Networking:** gNMI, gNOI, gNSI, OpenConfig/YANG, TACACS+, Arista EOS, IP routing<br>
+**Backend and delivery:** FastAPI, Redis/RQ, Docker, Linux, Jenkins, Azure DevOps, Grafana<br>
+**AI:** LLM agents (CrewAI, Autogen), MCP, retrieval-augmented generation, llama.cpp
