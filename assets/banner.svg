@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Vaibhav Khandelwal: I help make routing better. I build AI that shows its sources. I run LLMs on my own GPU.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Vaibhav Khandelwal: I work on routing solutions. I build AI that shows its sources. I run LLMs on my own GPU.">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#16120f"/>
@@ -77,7 +77,7 @@
     <rect x="60" y="52" width="462" height="38" rx="19" fill="url(#edge)" stroke="#ffffff" stroke-opacity=".45"/>
     <text x="80" y="78" class="tag">ROUTING/IP SOFTWARE ENGINEER · CIENA</text>
     <text x="58" y="162" class="name" fill="url(#brand)">Vaibhav Khandelwal</text>
-    <text x="60" y="222" class="line l1">I help make routing better.<tspan class="caret" fill="#e0a85a">▍</tspan></text>
+    <text x="60" y="222" class="line l1">I work on routing solutions.<tspan class="caret" fill="#e0a85a">▍</tspan></text>
     <text x="60" y="222" class="line l2">I build AI that shows its sources.<tspan class="caret" fill="#e0a85a">▍</tspan></text>
     <text x="60" y="222" class="line l3">I run LLMs on my own GPU.<tspan class="caret" fill="#e0a85a">▍</tspan></text>
   </g>

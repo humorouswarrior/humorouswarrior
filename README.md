@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Vaibhav Khandelwal: Routing/IP software engineer at Ciena. I help make routing better, build AI that shows its sources and run LLMs on my own GPU." width="100%">
+  <img src="assets/banner.svg" alt="Vaibhav Khandelwal: Routing/IP software engineer at Ciena. I work on routing solutions, build AI that shows its sources and run LLMs on my own GPU." width="100%">
 </p>
 
 <p align="center">
