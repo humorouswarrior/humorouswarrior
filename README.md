@@ -10,39 +10,43 @@
   ✉️ <a href="mailto:khandelwalv971@gmail.com"><b>khandelwalv971@gmail.com</b></a>
 </p>
 
-🛰️ **By day:** Python & Go that configures and secures routers over **gNMI, gNSI and OpenConfig** at Ciena.<br>
-🧠 **By night:** AI tools that **check their answers against the source** before anyone sees them.<br>
-⚡ **Fun fact:** my desktop GPU runs a 35B-parameter model at ~50 tokens/s.
+- 🛰️ **By day:** Python and Go that configure and secure routers over gNMI, gNSI and OpenConfig at Ciena
+- 🧠 **By night:** AI tools that check their answers against the source before anyone sees them
+- ⚡ **Fun fact:** my desktop GPU runs a 35B-parameter model at ~50 tokens/s
 
-### 🚀 Things I've built
+## 🚀 Things I've built
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🔌 <a href="https://github.com/humorouswarrior/llm-mcp">llm-mcp</a></h4>
-      16 AI tools behind one MCP server, with API keys, rate limits, TLS and audit logs. Code search: <b>19 ms → 1.4 ms</b>.
+      🔌 <b><a href="https://github.com/humorouswarrior/llm-mcp">llm-mcp</a></b><br>
+      16 AI tools behind one MCP server, with API keys, rate limits, TLS and audit logs. Code search went from <b>19 ms to 1.4 ms</b>.
     </td>
     <td width="50%" valign="top">
-      <h4>🤝 <a href="https://github.com/humorouswarrior/Cred-Support-Agent">Cred Support Agent</a></h4>
-      Three CrewAI agents with cited answers, PII masking, prompt-injection screening and an Autogen review team.
+      🤝 <b><a href="https://github.com/humorouswarrior/Cred-Support-Agent">Cred Support Agent</a></b><br>
+      Three CrewAI agents give cited answers, with PII masking, prompt-injection screening and an Autogen review team.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>📄 <a href="https://github.com/humorouswarrior/doc-chat">doc-chat</a></h4>
-      Ask your PDFs anything; every quote is verified on the real page. First answer: <b>44.6 s → 3.9 s</b>.
+      📄 <b><a href="https://github.com/humorouswarrior/doc-chat">doc-chat</a></b><br>
+      Ask your PDFs anything, and every quote is verified on the real page. First answer went from <b>44.6 s to 3.9 s</b>.
     </td>
     <td width="50%" valign="top">
-      <h4>🖥️ <a href="https://github.com/humorouswarrior/llamacpp-setup">llamacpp-setup</a></h4>
-      A 35B model on a 12 GB consumer GPU, serving coding assistants. Home of the tools above.
+      🖥️ <b><a href="https://github.com/humorouswarrior/llamacpp-setup">llamacpp-setup</a></b><br>
+      A 35B model on a 12 GB consumer GPU, serving coding assistants. It's the home of the tools above.
     </td>
   </tr>
 </table>
 
-### 🧰 Toolbox
+## 🧰 Toolbox
 
-<p>
-  <img src="https://skillicons.dev/icons?i=py,go,c,cpp,bash,docker,linux,fastapi,redis,postgres,mongodb,git,jenkins,azure,grafana,react,nextjs&perline=17" alt="Python, Go, C, C++, Bash, Docker, Linux, FastAPI, Redis, PostgreSQL, MongoDB, Git, Jenkins, Azure DevOps, Grafana, React, Next.js">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,go,c,cpp,bash,docker,linux,fastapi,redis&perline=9" alt="Python, Go, C, C++, Bash, Docker, Linux, FastAPI, Redis"><br>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,git,jenkins,azure,grafana,react,nextjs&perline=8" alt="PostgreSQL, MongoDB, Git, Jenkins, Azure DevOps, Grafana, React, Next.js">
 </p>
 
-**Networking:** gNMI · gNOI · gNSI · OpenConfig/YANG · TACACS+ · Arista EOS &nbsp;|&nbsp; **AI:** CrewAI · Autogen · MCP · RAG · llama.cpp
+<p align="center">
+  <b>Networking</b> &nbsp;gNMI · gNOI · gNSI · OpenConfig/YANG · TACACS+ · IP routing<br>
+  <b>AI</b> &nbsp;CrewAI · Autogen · MCP · RAG · llama.cpp
+</p>
