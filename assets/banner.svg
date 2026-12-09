@@ -75,7 +75,7 @@
 
     <!-- text -->
     <rect x="60" y="52" width="462" height="38" rx="19" fill="url(#edge)" stroke="#ffffff" stroke-opacity=".45"/>
-    <text x="80" y="78" class="tag">ROUTING/IP SOFTWARE ENGINEER · CIENA</text>
+    <text x="80" y="78" class="tag">ROUTING/IP SOFTWARE ENGINEER - 1B · CIENA</text>
     <text x="58" y="162" class="name" fill="url(#brand)">Vaibhav Khandelwal</text>
     <text x="60" y="222" class="line l1">I work on routing solutions.<tspan class="caret" fill="#e0a85a">▍</tspan></text>
     <text x="60" y="222" class="line l2">I build AI that shows its sources.<tspan class="caret" fill="#e0a85a">▍</tspan></text>

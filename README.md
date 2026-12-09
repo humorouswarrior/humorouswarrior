@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Vaibhav Khandelwal: Routing/IP software engineer at Ciena. I work on routing solutions, build AI that shows its sources and run LLMs on my own GPU." width="100%">
+  <img src="assets/banner.svg" alt="Vaibhav Khandelwal: Routing/IP Software Engineer - 1B at Ciena. I work on routing solutions, build AI that shows its sources and run LLMs on my own GPU." width="100%">
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
   ✉️ <a href="mailto:khandelwalv971@gmail.com"><b>khandelwalv971@gmail.com</b></a>
 </p>
 
-- 🛰️ **By day:** router management and security software at Ciena (Python, Go, gNMI, gNSI, OpenConfig). I automate its integration tests, own the security side of our automation, and built **Monitor Essentials** for device monitoring and crash and syslog analysis
+- 🛰️ **By day:** router management and security code infrastructure at Ciena (Python, Go, gNMI, gNSI, OpenConfig). I automate its integration tests, own the security side of our automation, and built **Monitor Essentials** for device monitoring and crash and syslog analysis
 - 🧠 **By night:** AI tools that check their answers against the source before anyone sees them
 - ⚡ **Fun fact:** my desktop GPU runs a 35B-parameter model at ~50 tokens/s
 
